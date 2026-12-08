@@ -1,15 +1,12 @@
 # nikrause.github.io
 
-The root of nikrause.github.io. It holds one file that matters:
-`.well-known/webauthn`, the list of addresses that may use passkeys made for
-nikrause.github.io (WebAuthn Related Origin Requests). deContact at
-https://nikrause.github.io/deContact/ makes its passkeys for this domain, and
-the instances listed there (P2P-Kontakt, Le Space Kontakte) use the same
-passkeys through this file.
+The root of nikrause.github.io. Nothing is served from here at present.
 
-Check that it is served as JSON:
+For a few hours on 2026-12-08 it held `.well-known/webauthn`, a list of
+addresses that were to share the passkeys of nikrause.github.io (WebAuthn
+Related Origin Requests). The file was taken out again. deContact at
+https://nikrause.github.io/deContact/ makes its passkeys for this domain as
+before and needs no file here.
 
-    curl -sI https://nikrause.github.io/.well-known/webauthn | grep -i content-type
-
-`.nojekyll` keeps GitHub Pages from leaving out the `.well-known` directory.
-See docs/run-your-own-instance.md in NiKrause/deContact.
+`.nojekyll` stays, so GitHub Pages does not turn this README into a page at
+the root.
